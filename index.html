@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Folasade George, RN | Registered Nurse Portfolio</title>
+<meta name="description" content="Professional portfolio of Folasade George, Registered Nurse specializing in psychiatric nursing, patient care, clinical leadership, and healthcare excellence.">
+<meta name="keywords" content="Registered Nurse, Psychiatric Nurse, Mental Health Nursing, Healthcare Leadership, Texas RN">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0F172A;
+    --slate: #334155;
+    --gold: #C8A96B;
+    --gold-light: #E8D5A3;
+    --white: #FFFFFF;
+    --surface: #F8FAFC;
+    --text: #1E293B;
+    --text-muted: #64748B;
+    --border: #E2E8F0;
+    --shadow: 0 4px 24px rgba(15,23,42,0.08);
+    --shadow-lg: 0 12px 48px rgba(15,23,42,0.14);
+    --radius: 12px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(15, 23, 42, 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(200, 169, 107, 0.2);
+    padding: 0 5%;
+    transition: all 0.3s ease;
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .nav-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 0.01em;
+  }
+  .nav-brand span { color: var(--gold); }
+  .nav-links {
+    display: flex;
+    gap: 36px;
+    list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
+  }
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: var(--white);
+    transition: all 0.3s;
+  }
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    padding: 24px 5%;
+    z-index: 999;
+    border-bottom: 1px solid rgba(200,169,107,0.2);
+  }
+  .mobile-menu.open { display: block; }
+  .mobile-menu a {
+    display: block;
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    letter-spacing: 0.03em;
+  }
+  .mobile-menu a:hover { color: var(--gold); }
+
+  /* SECTIONS */
+  section { padding: 96px 5%; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .section-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-size: clamp(32px, 4vw, 46px);
+    color: var(--navy);
+    margin-bottom: 16px;
+  }
+  .section-subtitle {
+    font-size: 17px;
+    color: var(--text-muted);
+    max-width: 560px;
+    line-height: 1.7;
+    margin-bottom: 56px;
+  }
+  .gold-line {
+    width: 56px;
+    height: 3px;
+    background: var(--gold);
+    margin-bottom: 48px;
+    border-radius: 2px;
+  }
+
+  /* HERO */
+  #home {
+    background: var(--navy);
+    padding-top: 70px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  #home::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(200,169,107,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  #home::after {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    left: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(200,169,107,0.04) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 80px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 80px 0;
+  }
+  .hero-content { animation: fadeUp 0.8s ease both; }
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(200,169,107,0.12);
+    border: 1px solid rgba(200,169,107,0.3);
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 100px;
+    margin-bottom: 32px;
+  }
+  .hero-tag::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+  .hero-name {
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.08;
+    margin-bottom: 8px;
+    letter-spacing: -0.01em;
+  }
+  .hero-name .rn {
+    color: var(--gold);
+    font-size: 0.5em;
+    vertical-align: super;
+    font-weight: 400;
+  }
+  .hero-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .hero-divider {
+    width: 48px;
+    height: 2px;
+    background: var(--gold);
+    margin-bottom: 28px;
+  }
+  .hero-intro {
+    font-size: 18px;
+    color: rgba(255,255,255,0.72);
+    line-height: 1.8;
+    max-width: 540px;
+    margin-bottom: 48px;
+  }
+  .hero-btns {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 15px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    cursor: pointer;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(200,169,107,0.3); }
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    padding: 15px 32px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border: 1px solid rgba(255,255,255,0.25);
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-1px); }
+  .hero-image-wrap {
+    position: relative;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+  .hero-image-frame {
+    width: 100%;
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, rgba(200,169,107,0.15) 0%, rgba(51,65,85,0.4) 100%);
+    border-radius: 16px;
+    border: 1px solid rgba(200,169,107,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-image-frame::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(15,23,42,0.8) 100%);
+  }
+  .hero-monogram {
+    font-family: 'Playfair Display', serif;
+    font-size: 120px;
+    font-weight: 700;
+    color: rgba(200,169,107,0.12);
+    position: absolute;
+    user-select: none;
+  }
+  .hero-image-badge {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .badge-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--navy);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+  .badge-text .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1;
+  }
+  .badge-text .label {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .hero-corner-badge {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 80px;
+    height: 80px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow);
+  }
+  .hero-corner-badge .big { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--navy); line-height: 1; }
+  .hero-corner-badge .sm { font-size: 10px; font-weight: 600; color: var(--navy); opacity: 0.7; }
+
+  /* STATS */
+  #summary {
+    background: var(--surface);
+    padding: 72px 5%;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    margin-bottom: 64px;
+  }
+  .stat-card {
+    background: var(--white);
+    padding: 40px 32px;
+    text-align: center;
+  }
+  .stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .stat-number span { color: var(--gold); }
+  .stat-label {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+  }
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .summary-text h2 { font-size: 38px; color: var(--navy); margin-bottom: 20px; }
+  .summary-text p { color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; }
+  .highlights-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .highlights-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--slate);
+  }
+  .highlights-list li::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* COMPETENCIES */
+  #skills {
+    background: var(--white);
+  }
+  .competency-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .competency-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 24px;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .competency-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+    transform-origin: left;
+  }
+  .competency-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--gold-light);
+  }
+  .competency-card:hover::after { transform: scaleX(1); }
+  .competency-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(200,169,107,0.1);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+  .competency-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+  }
+  .competency-card p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* TIMELINE */
+  #experience {
+    background: var(--navy);
+    position: relative;
+  }
+  #experience .section-title { color: var(--white); }
+  #experience .section-subtitle { color: rgba(255,255,255,0.55); }
+  #experience .section-label { color: var(--gold); }
+  .timeline {
+    position: relative;
+    padding-left: 40px;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background: rgba(200,169,107,0.2);
+  }
+  .timeline-item {
+    position: relative;
+    padding-bottom: 48px;
+  }
+  .timeline-item:last-child { padding-bottom: 0; }
+  .timeline-dot {
+    position: absolute;
+    left: -44px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    background: var(--gold);
+    border-radius: 50%;
+    border: 2px solid var(--navy);
+    box-shadow: 0 0 0 3px rgba(200,169,107,0.2);
+  }
+  .timeline-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(200,169,107,0.12);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    transition: all 0.2s;
+  }
+  .timeline-card:hover {
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(200,169,107,0.25);
+  }
+  .timeline-date {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .timeline-org {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .timeline-role {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 16px;
+  }
+  .timeline-bullets {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+  .timeline-bullets li {
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    display: flex;
+    gap: 10px;
+    line-height: 1.5;
+  }
+  .timeline-bullets li::before {
+    content: '—';
+    color: var(--gold);
+    flex-shrink: 0;
+    opacity: 0.7;
+  }
+  .early-roles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding-bottom: 0;
+  }
+  .early-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(200,169,107,0.1);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+  }
+  .early-card .org { font-family: 'Playfair Display', serif; font-size: 16px; color: rgba(255,255,255,0.8); margin-bottom: 4px; }
+  .early-card .loc { font-size: 12px; color: rgba(255,255,255,0.4); }
+  .early-card .dates { font-size: 11px; color: var(--gold); font-weight: 600; letter-spacing: 0.06em; margin-top: 6px; }
+  .section-divider {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(200,169,107,0.5);
+    margin: 32px 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .section-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(200,169,107,0.15);
+  }
+
+  /* LEADERSHIP */
+  #leadership {
+    background: var(--surface);
+  }
+  .leadership-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .leadership-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 36px;
+    position: relative;
+    overflow: hidden;
+  }
+  .leadership-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--navy), var(--gold));
+  }
+  .leadership-card h3 {
+    font-size: 20px;
+    color: var(--navy);
+    margin-bottom: 12px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+  }
+  .leadership-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tag {
+    background: rgba(200,169,107,0.08);
+    border: 1px solid rgba(200,169,107,0.2);
+    color: var(--slate);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 100px;
+    letter-spacing: 0.02em;
+  }
+
+  /* EDUCATION */
+  #education {
+    background: var(--white);
+  }
+  .edu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .edu-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 36px 28px;
+    text-align: center;
+    transition: all 0.25s;
+    position: relative;
+  }
+  .edu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+  .edu-icon {
+    width: 64px;
+    height: 64px;
+    background: var(--navy);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    margin: 0 auto 20px;
+  }
+  .edu-card h3 {
+    font-size: 18px;
+    color: var(--navy);
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .edu-card .school {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+  .edu-card .year {
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  /* SKILLS BAR */
+  .skills-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    margin-top: 64px;
+    padding-top: 64px;
+    border-top: 1px solid var(--border);
+  }
+  .skill-label-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+  .skill-label-row span:first-child {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .skill-label-row span:last-child {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .skill-bar {
+    height: 4px;
+    background: var(--border);
+    border-radius: 2px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  .skill-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--navy), var(--gold));
+    border-radius: 2px;
+    transform-origin: left;
+    animation: barFill 1s ease both;
+  }
+  @keyframes barFill {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+  .lang-grid {
+    display: grid;
+    gap: 20px;
+  }
+  .lang-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background: var(--surface);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .lang-flag {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+  .lang-name {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .lang-level {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* TESTIMONIALS */
+  #testimonials {
+    background: var(--navy);
+    padding: 96px 5%;
+  }
+  #testimonials .section-title { color: var(--white); }
+  #testimonials .section-label { color: var(--gold); }
+  #testimonials .section-subtitle { color: rgba(255,255,255,0.5); }
+  .testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .testimonial-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(200,169,107,0.12);
+    border-radius: var(--radius);
+    padding: 32px;
+  }
+  .testimonial-quote {
+    font-size: 40px;
+    color: var(--gold);
+    line-height: 1;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 16px;
+    opacity: 0.6;
+  }
+  .testimonial-text {
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.8;
+    font-style: italic;
+    margin-bottom: 24px;
+  }
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(200,169,107,0.15);
+    border: 1px solid rgba(200,169,107,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--gold);
+    font-weight: 700;
+  }
+  .author-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--white);
+  }
+  .author-role {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+  }
+  .testimonials-note {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.3);
+    font-style: italic;
+  }
+
+  /* CONTACT */
+  #contact {
+    background: var(--surface);
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .contact-info h2 {
+    font-size: 38px;
+    color: var(--navy);
+    margin-bottom: 16px;
+  }
+  .contact-info p {
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 40px;
+  }
+  .contact-details {
+    display: grid;
+    gap: 20px;
+  }
+  .contact-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .contact-icon-wrap {
+    width: 44px;
+    height: 44px;
+    background: var(--navy);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 18px;
+  }
+  .contact-item-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 2px;
+  }
+  .contact-item-value {
+    font-size: 15px;
+    color: var(--text);
+    font-weight: 500;
+  }
+  .contact-form {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 48px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+  }
+  .form-group {
+    margin-bottom: 24px;
+  }
+  .form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--slate);
+    margin-bottom: 8px;
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: var(--text);
+    transition: all 0.2s;
+    outline: none;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus {
+    border-color: var(--gold);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(200,169,107,0.12);
+  }
+  .form-group textarea {
+    height: 140px;
+    resize: vertical;
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy);
+    padding: 48px 5%;
+    text-align: center;
+    border-top: 1px solid rgba(200,169,107,0.15);
+  }
+  .footer-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .footer-name span { color: var(--gold); }
+  .footer-tagline {
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 32px;
+  }
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    list-style: none;
+    margin-bottom: 32px;
+  }
+  .footer-links a {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy {
+    font-size: 12px;
+    color: rgba(255,255,255,0.25);
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .hero-image-wrap { max-width: 360px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .competency-grid { grid-template-columns: repeat(2, 1fr); }
+    .edu-grid { grid-template-columns: repeat(2, 1fr); }
+    .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+    .testimonial-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    section { padding: 72px 4%; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .summary-grid { grid-template-columns: 1fr; gap: 40px; }
+    .leadership-grid { grid-template-columns: 1fr; }
+    .skills-section { grid-template-columns: 1fr; gap: 40px; }
+    .competency-grid { grid-template-columns: 1fr 1fr; }
+    .edu-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .testimonial-grid { grid-template-columns: 1fr; }
+    .contact-form { padding: 32px 24px; }
+    .early-roles { grid-template-columns: 1fr; }
+    .hero-corner-badge { width: 64px; height: 64px; top: -12px; right: -12px; }
+    .hero-corner-badge .big { font-size: 18px; }
+    .hero-image-badge { bottom: -12px; left: -12px; padding: 12px 16px; }
+  }
+  @media (max-width: 480px) {
+    .hero-name { font-size: 38px; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .highlights-list { grid-template-columns: 1fr; }
+    .competency-grid { grid-template-columns: 1fr; }
+    .hero-btns { flex-direction: column; }
+    .btn-primary, .btn-outline { text-align: center; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-brand">Folasade <span>George</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMenu()">Home</a>
+  <a href="#experience" onclick="closeMenu()">Experience</a>
+  <a href="#leadership" onclick="closeMenu()">Leadership</a>
+  <a href="#education" onclick="closeMenu()">Education</a>
+  <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-grid">
+    <div class="hero-content">
+      <div class="hero-tag">Texas Licensed Registered Nurse</div>
+      <h1 class="hero-name">Folasade George<sup class="rn">RN</sup></h1>
+      <p class="hero-title">Registered Nurse · Psychiatric Specialist</p>
+      <div class="hero-divider"></div>
+      <p class="hero-intro">Dedicated Registered Nurse with over 20 years of clinical excellence, specializing in psychiatric care, patient advocacy, charge nurse leadership, and dual-diagnosis patient management across premier healthcare institutions.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Contact Me</a>
+        <a href="#experience" class="btn-outline">View Experience</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-frame">
+        <span class="hero-monogram">FG</span>
+        <div class="hero-corner-badge">
+          <span class="big">RN</span>
+          <span class="sm">Licensed</span>
+        </div>
+      </div>
+      <div class="hero-image-badge">
+        <div class="badge-icon">🏥</div>
+        <div class="badge-text">
+          <div class="num">20<span style="color:var(--gold)">+</span></div>
+          <div class="label">Years of Excellence</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUMMARY + STATS -->
+<section id="summary">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat-card">
+        <div class="stat-number">20<span>+</span></div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">6<span>+</span></div>
+        <div class="stat-label">Healthcare Facilities</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">1K<span>+</span></div>
+        <div class="stat-label">Patients Served</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" style="font-size:38px;">Texas</div>
+        <div class="stat-label">RN Licensed</div>
+      </div>
+    </div>
+
+    <div class="summary-grid">
+      <div class="summary-text reveal">
+        <p class="section-label">Professional Summary</p>
+        <h2 class="section-title">A Career Defined by Compassionate Excellence</h2>
+        <div class="gold-line"></div>
+        <p>Folasade George is a seasoned Registered Nurse whose career spans over two decades across psychiatric units, Veterans Affairs facilities, and long-term care settings in Texas, Maryland, Washington D.C., and New Jersey.</p>
+        <p>Her clinical expertise is matched by proven leadership — as a Charge Nurse she has supervised clinical teams, mentored newly hired nurses, and ensured safe, therapeutic environments for some of the most vulnerable patient populations.</p>
+      </div>
+      <div class="reveal">
+        <p class="section-label">Core Highlights</p>
+        <h2 class="section-title" style="font-size:28px; margin-bottom: 24px;">Areas of Expertise</h2>
+        <ul class="highlights-list">
+          <li>Registered Nurse — Texas</li>
+          <li>Psychiatric Nursing Specialist</li>
+          <li>Charge Nurse Leadership</li>
+          <li>Patient Advocacy</li>
+          <li>Dual Diagnosis Experience</li>
+          <li>New Nurse Preceptorship</li>
+          <li>Medication Administration</li>
+          <li>Clinical Documentation</li>
+          <li>Patient Safety Management</li>
+          <li>VA Healthcare System</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETENCIES -->
+<section id="skills">
+  <div class="container">
+    <p class="section-label reveal">Core Competencies</p>
+    <h2 class="section-title reveal">Clinical Expertise</h2>
+    <div class="gold-line reveal"></div>
+    <p class="section-subtitle reveal">Evidence-based nursing practice across psychiatric, medical-surgical, and long-term care settings.</p>
+    <div class="competency-grid">
+      <div class="competency-card reveal">
+        <div class="competency-icon">🧠</div>
+        <h3>Psychiatric Nursing</h3>
+        <p>Specialist in acute psychiatric care and dual-diagnosis patient management across inpatient psychiatric units.</p>
+      </div>
+      <div class="competency-card reveal">
+        <div class="competency-icon">📋</div>
+        <h3>Clinical Assessment</h3>
+        <p>Comprehensive physical and mental health assessments using the nursing process to guide individualized care plans.</p>
+      </div>
+      <div class="competency-card reveal">
+        <div class="competency-icon">💊</div>
+        <h3>Medication Administration</h3>
+        <p>Precise medication and treatment administration with thorough review of orders to ensure accuracy and patient safety.</p>
+      </div>
+      <div class="competency-card reveal">
+        <div class="competency-icon">👩‍⚕️</div>
+        <h3>Patient Education</h3>
+        <p>Disease prevention, health promotion, and therapeutic teaching tailored to individual patient needs and readiness.</p>
+      </div>
+      <div class="competency-card reveal">
+        <div class="competency-icon">🏥</div>
+        <h3>Team Leadership</h3>
+        <p>Charge nurse supervision of nursing teams and psychiatric technicians ensuring milieu safety and clinical excellence.</p>
+      </div>
+      <div class="competency-card reveal">
+        <div class="competency-icon">🤝</div>
+        <h3>Care Coordination</h3>
+        <p>Seamless coordination of admissions, transfers, and discharges to optimize patient flow and continuity of care.</p>
+      </div>
+      <div class="competency-card reveal">
+        <div class="competency-icon">🌿</div>
+        <h3>Mental Health Support</h3>
+        <p>Therapeutic engagement with psychiatric patients including monitoring of patients detoxing from alcohol and substances.</p>
+      </div>
+      <div class="competency-card reveal">
+        <div class="competency-icon">📊</div>
+        <h3>Clinical Documentation</h3>
+        <p>Accurate clinical records, medication administration documentation, and compliance with healthcare standards.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE TIMELINE -->
+<section id="experience">
+  <div class="container">
+    <p class="section-label reveal">Career Timeline</p>
+    <h2 class="section-title reveal">Clinical Experience</h2>
+    <div class="gold-line reveal"></div>
+    <p class="section-subtitle reveal">Over two decades of dedicated service across leading healthcare institutions in Texas, Maryland, Washington D.C., and New Jersey.</p>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-date">September 2017 – Present</div>
+          <div class="timeline-org">Advent Health of Central Texas</div>
+          <div class="timeline-role">Registered Nurse · Killeen, Texas</div>
+          <ul class="timeline-bullets">
+            <li>Utilizing the nursing process to care for psychiatric and dual-diagnosed patients</li>
+            <li>Precepting of newly hired nurses in clinical protocols and patient care standards</li>
+            <li>Supervising nursing staff as a unit charge nurse to ensure a safe therapeutic milieu</li>
+            <li>Assessing patients' physical and mental wellbeing comprehensively</li>
+            <li>Teaching patients on disease prevention and health promotion strategies</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-date">March 2016 – June 2017</div>
+          <div class="timeline-org">Cross Creek Hospital</div>
+          <div class="timeline-role">Registered Nurse · Austin, Texas</div>
+          <ul class="timeline-bullets">
+            <li>Provided psychiatric and dual-diagnosis nursing care using the full nursing process</li>
+            <li>Served as charge nurse supervising team to maintain a safe clinical milieu</li>
+            <li>Mentored newly hired nurses through structured preceptorship programs</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-date">November 2015 – March 2016</div>
+          <div class="timeline-org">Austin State Hospital</div>
+          <div class="timeline-role">Registered Nurse · Austin, Texas</div>
+          <ul class="timeline-bullets">
+            <li>Inpatient psychiatric nursing care for complex patient populations</li>
+            <li>Charge nurse responsibilities ensuring compliance with clinical standards</li>
+            <li>Medication and treatment administration with order accuracy review</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-date">November 2010 – August 2015</div>
+          <div class="timeline-org">Veterans Affairs Medical Center</div>
+          <div class="timeline-role">Registered Nurse — Psychiatric Unit · Washington, D.C.</div>
+          <ul class="timeline-bullets">
+            <li>Psychiatric and dual-diagnosis care for the nation's veterans in a federal healthcare setting</li>
+            <li>Monitoring patients detoxing from alcohol dependence and other substances</li>
+            <li>Supervision of psychiatric technicians for compliance with clinical and psychiatric procedures</li>
+            <li>Charge nurse oversight of unit operations and patient safety management</li>
+            <li>Preceptorship of newly hired nursing staff in VA protocols</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-date">November 2007 – September 2010</div>
+          <div class="timeline-org">Sinai Hospital</div>
+          <div class="timeline-role">Registered Nurse — Psychiatric Unit · Baltimore, Maryland</div>
+          <ul class="timeline-bullets">
+            <li>Full-scope psychiatric nursing including dual-diagnosis patient management</li>
+            <li>Charge nurse responsibilities with oversight of nursing team and psychiatric technicians</li>
+            <li>Substance detox monitoring and mental health assessments</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-date">September 2002 – November 2007</div>
+          <div class="timeline-org">Sheppard Pratt Health System</div>
+          <div class="timeline-role">Registered Nurse · Ellicott City, Maryland</div>
+          <ul class="timeline-bullets">
+            <li>Five-year tenure at a nationally recognized behavioral health system</li>
+            <li>Psychiatric nursing care, charge nurse leadership, and nurse preceptorship</li>
+            <li>Medication order review, patient education, and care coordination</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-divider reveal">Licensed Practical Nurse Roles</div>
+
+      <div class="early-roles timeline-item reveal">
+        <div class="timeline-dot" style="top: 24px;"></div>
+        <div class="early-card">
+          <div class="org">Fairfield Nursing Home</div>
+          <div class="loc">Crownsville, Maryland</div>
+          <div class="dates">May 2001 – September 2002</div>
+        </div>
+        <div class="early-card">
+          <div class="org">Heartland Assisted Living</div>
+          <div class="loc">Ellicott City, Maryland</div>
+          <div class="dates">June 1998 – December 2001</div>
+        </div>
+        <div class="early-card">
+          <div class="org">Glen Burnie Health & Rehabilitation</div>
+          <div class="loc">Glen Burnie, Maryland</div>
+          <div class="dates">January 1998 – June 1998</div>
+        </div>
+        <div class="early-card">
+          <div class="org">WatersEdge Convalescent Center</div>
+          <div class="loc">Trenton, New Jersey</div>
+          <div class="dates">September 1996 – December 1997</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="container">
+    <p class="section-label reveal">Leadership Profile</p>
+    <h2 class="section-title reveal">Clinical Leadership</h2>
+    <div class="gold-line reveal"></div>
+    <p class="section-subtitle reveal">Proven leadership experience guiding nursing teams, mentoring emerging clinicians, and maintaining clinical excellence under demanding conditions.</p>
+    <div class="leadership-grid">
+      <div class="leadership-card reveal">
+        <h3>Charge Nurse Responsibilities</h3>
+        <p>Extensive experience as unit charge nurse across psychiatric facilities, providing real-time clinical oversight, ensuring safe and therapeutic milieu, and coordinating with multidisciplinary teams.</p>
+        <div class="tag-list">
+          <span class="tag">Unit Supervision</span>
+          <span class="tag">Clinical Oversight</span>
+          <span class="tag">Safety Management</span>
+          <span class="tag">Team Coordination</span>
+        </div>
+      </div>
+      <div class="leadership-card reveal">
+        <h3>New Nurse Preceptorship</h3>
+        <p>Dedicated mentor to newly hired nurses across multiple facilities, guiding orientation, clinical skill development, and integration into psychiatric care environments.</p>
+        <div class="tag-list">
+          <span class="tag">Nurse Orientation</span>
+          <span class="tag">Skill Development</span>
+          <span class="tag">Mentorship</span>
+          <span class="tag">Clinical Education</span>
+        </div>
+      </div>
+      <div class="leadership-card reveal">
+        <h3>Psychiatric Technician Supervision</h3>
+        <p>Supervised psychiatric technicians at VA Medical Center and Sheppard Pratt to ensure full compliance with established clinical and psychiatric care procedures and protocols.</p>
+        <div class="tag-list">
+          <span class="tag">Staff Supervision</span>
+          <span class="tag">Compliance</span>
+          <span class="tag">Psych Tech Oversight</span>
+          <span class="tag">Protocol Adherence</span>
+        </div>
+      </div>
+      <div class="leadership-card reveal">
+        <h3>Patient Safety Management</h3>
+        <p>Consistent track record of maintaining therapeutic and safe clinical environments, with expertise in substance detox monitoring, dual-diagnosis management, and crisis protocols.</p>
+        <div class="tag-list">
+          <span class="tag">Detox Monitoring</span>
+          <span class="tag">Crisis Management</span>
+          <span class="tag">Dual Diagnosis</span>
+          <span class="tag">Risk Assessment</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <p class="section-label reveal">Academic Background</p>
+    <h2 class="section-title reveal">Education &amp; Certifications</h2>
+    <div class="gold-line reveal"></div>
+    <p class="section-subtitle reveal">Foundation of academic excellence and professional licensure supporting a distinguished nursing career.</p>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <h3>Associate Degree in Nursing</h3>
+        <div class="school">Community College of Baltimore County</div>
+        <div class="school" style="font-size:13px; color: var(--text-muted)">LPN–RN Bridge Program · Essex, Maryland</div>
+        <div class="year">Class of 2006</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <h3>Bachelor of Science, Sociology</h3>
+        <div class="school">Minnesota State University, Mankato</div>
+        <div class="school" style="font-size:13px; color: var(--text-muted)">Mankato, Minnesota</div>
+        <div class="year">Class of 1983</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-icon">✅</div>
+        <h3>NCLEX Registered Nurse Certification</h3>
+        <div class="school">National Council Licensure Examination</div>
+        <div class="school" style="font-size:13px; color: var(--text-muted)">National Board Certification</div>
+        <div class="year">Certified RN</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-icon">📜</div>
+        <h3>Texas RN License</h3>
+        <div class="school">State of Texas Board of Nursing</div>
+        <div class="school" style="font-size:13px; color: var(--text-muted)">Active License</div>
+        <div class="year">Currently Active</div>
+      </div>
+      <div class="edu-card reveal" style="grid-column: span 1;">
+        <div class="edu-icon">🇺🇸</div>
+        <h3>U.S. Citizenship</h3>
+        <div class="school">United States of America</div>
+        <div class="school" style="font-size:13px; color: var(--text-muted)">Eligible to work without restrictions</div>
+        <div class="year">US Citizen</div>
+      </div>
+    </div>
+
+    <div class="skills-section">
+      <div class="reveal">
+        <p class="section-label" style="margin-bottom:20px;">Technical Skills</p>
+        <div>
+          <div class="skill-label-row"><span>Microsoft Word</span><span>Advanced</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div>
+          <div class="skill-label-row"><span>Microsoft Excel</span><span>Advanced</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:85%"></div></div>
+          <div class="skill-label-row"><span>Microsoft PowerPoint</span><span>Proficient</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:80%"></div></div>
+          <div class="skill-label-row"><span>Microsoft Access</span><span>Proficient</span></div>
+          <div class="skill-bar"><div class="skill-bar-fill" style="width:70%"></div></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="section-label" style="margin-bottom:20px;">Language Proficiency</p>
+        <div class="lang-grid">
+          <div class="lang-item">
+            <div class="lang-flag">🇺🇸</div>
+            <div>
+              <div class="lang-name">English</div>
+              <div class="lang-level">Native / Full Professional Proficiency</div>
+            </div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-flag">🇳🇬</div>
+            <div>
+              <div class="lang-name">Yoruba</div>
+              <div class="lang-level">Native Proficiency</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <p class="section-label reveal">Professional References</p>
+    <h2 class="section-title reveal">Testimonials</h2>
+    <div class="gold-line reveal"></div>
+    <p class="section-subtitle reveal">Professional endorsements from colleagues, supervisors, and healthcare leadership.</p>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-quote">&ldquo;</div>
+        <p class="testimonial-text">A dedicated and compassionate nurse whose commitment to patient wellbeing and clinical excellence sets the standard for our unit. Her leadership as charge nurse is exceptional.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">—</div>
+          <div>
+            <div class="author-name">Reference Available</div>
+            <div class="author-role">Healthcare Professional · Upon Request</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-quote">&ldquo;</div>
+        <p class="testimonial-text">Her ability to mentor newly hired nurses while managing a full patient load as charge nurse is remarkable. She elevates every team she is part of.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">—</div>
+          <div>
+            <div class="author-name">Reference Available</div>
+            <div class="author-role">Nursing Supervisor · Upon Request</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-quote">&ldquo;</div>
+        <p class="testimonial-text">Over two decades of clinical experience combined with warmth and dedication to each patient — Folasade represents the highest ideals of the nursing profession.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">—</div>
+          <div>
+            <div class="author-name">Reference Available</div>
+            <div class="author-role">Clinical Colleague · Upon Request</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="testimonials-note">Full transcripts and professional references available upon request.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="section-label reveal">Get in Touch</p>
+        <h2 class="section-title reveal">Contact Folasade</h2>
+        <div class="gold-line reveal"></div>
+        <p class="reveal">Available for registered nurse positions in inpatient and outpatient care settings. Reach out to discuss opportunities, collaboration, or professional inquiries.</p>
+        <div class="contact-details">
+          <div class="contact-item reveal">
+            <div class="contact-icon-wrap">📞</div>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-value">(410) 279-1909</div>
+            </div>
+          </div>
+          <div class="contact-item reveal">
+            <div class="contact-icon-wrap">✉️</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">Sade2580@yahoo.com</div>
+            </div>
+          </div>
+          <div class="contact-item reveal">
+            <div class="contact-icon-wrap">📍</div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-value">Pflugerville, TX 78660</div>
+            </div>
+          </div>
+          <div class="contact-item reveal">
+            <div class="contact-icon-wrap">🏥</div>
+            <div>
+              <div class="contact-item-label">Availability</div>
+              <div class="contact-item-value">Open to Inpatient &amp; Outpatient Roles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <h3 style="font-family:'Playfair Display',serif; font-size:24px; color:var(--navy); margin-bottom:8px;">Send a Message</h3>
+        <p style="font-size:14px; color:var(--text-muted); margin-bottom:28px;">All inquiries responded to within 24–48 hours.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="your@email.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Position inquiry, collaboration…">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Please share the details of your inquiry…"></textarea>
+        </div>
+        <button class="btn-primary" style="width:100%; justify-content:center;" onclick="handleSubmit()">
+          Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Folasade <span>George</span>, RN</div>
+  <div class="footer-tagline">Registered Nurse · Psychiatric Specialist · Texas Licensed</div>
+  <ul class="footer-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© 2025 Folasade George, RN. All rights reserved. · Pflugerville, Texas</div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  function handleSubmit() {
+    const btn = event.target;
+    btn.textContent = 'Message Sent ✓';
+    btn.style.background = '#1E293B';
+    setTimeout(() => {
+      btn.textContent = 'Send Message';
+      btn.style.background = '';
+      document.getElementById('name').value = '';
+      document.getElementById('email').value = '';
+      document.getElementById('subject').value = '';
+      document.getElementById('message').value = '';
+    }, 3000);
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+</body>
+</html>
